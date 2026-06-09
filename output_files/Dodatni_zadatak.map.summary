@@ -1,0 +1,16 @@
+Analysis & Synthesis Status : Successful - Thu Jan 29 18:07:45 2026
+Quartus Prime Version : 19.1.0 Build 670 09/22/2019 SJ Lite Edition
+Revision Name : Dodatni_zadatak
+Top-level Entity Name : Dodatni_zadatak
+Family : MAX 10
+Total logic elements : 42
+    Total combinational functions : 42
+    Dedicated logic registers : 19
+Total registers : 19
+Total pins : 40
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0
+UFM blocks : 0
+ADC blocks : 0

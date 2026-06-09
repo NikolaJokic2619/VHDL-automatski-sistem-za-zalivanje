@@ -1,0 +1,81 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "oPUMP",
+					"strict" : false
+				},
+				{
+					"name" : "oNO_WATER",
+					"strict" : false
+				},
+				{
+					"name" : "oSENSOR",
+					"strict" : false
+				},
+				{
+					"name" : "oSTATE[0]",
+					"strict" : false
+				},
+				{
+					"name" : "oSTATE[1]",
+					"strict" : false
+				},
+				{
+					"name" : "oSTATE[2]",
+					"strict" : false
+				},
+				{
+					"name" : "oSTATE[3]",
+					"strict" : false
+				},
+				{
+					"name" : "oSTATE[4]",
+					"strict" : false
+				},
+				{
+					"name" : "iRAIN[6]",
+					"strict" : false
+				},
+				{
+					"name" : "iRAIN[2]",
+					"strict" : false
+				},
+				{
+					"name" : "iRAIN[3]",
+					"strict" : false
+				},
+				{
+					"name" : "iRAIN[0]",
+					"strict" : false
+				},
+				{
+					"name" : "iRAIN[1]",
+					"strict" : false
+				},
+				{
+					"name" : "iRAIN[4]",
+					"strict" : false
+				},
+				{
+					"name" : "iRAIN[5]",
+					"strict" : false
+				},
+				{
+					"name" : "iCLK",
+					"strict" : false
+				},
+				{
+					"name" : "iRST",
+					"strict" : false
+				},
+				{
+					"name" : "iSTART",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
